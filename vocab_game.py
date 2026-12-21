@@ -156,7 +156,7 @@ ans2 = st.text_input(
     "ข้อ 2: Cats love to eat `f _ s h`. 🐟",
     value=st.session_state.ans2_val,
 )
-an3 = st.text_input(
+ans3 = st.text_input(
     "ข้อ 3: You drive a 'c _ _' to work. 🚗",
     value=st.session_state.ans3_val,
 )
